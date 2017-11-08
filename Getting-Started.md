@@ -15,5 +15,8 @@ Set up with Python? Good! Proceed to step 2.
 <h2> Installing Python modules</h2>
 <h4>AKA Command Line Superpowers</h4>
 
-Open the command prompt with `Windows`+`R`. This is that dank black screen with a blinking cursor that all the strange computer people seem to have on their screens, shown [here](https://en.wikipedia.org/wiki/Cmd.exe) in all its glory. Your parents or professors might call it the "MS-DOS prompt". Ignore them, they are wrong.
+Open the command prompt by pressing `Windows`+`R` and typing `cmd` in the little window that appears. The command prompt is that dank black screen with a blinking cursor that all the strange computer people seem to have on their screens, shown [here](https://en.wikipedia.org/wiki/Cmd.exe) in all its glory. Your parents or professors might call it the "MS-DOS prompt". Ignore them, they are wrong.
+
+In the command prompt, type: <kbd>python --version</kbd>
+
 
