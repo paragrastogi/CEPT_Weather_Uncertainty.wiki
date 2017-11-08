@@ -7,7 +7,7 @@ This repository contains Python scripts and Python-based Jupyter notebooks to ac
 Parag is the sole author of these scripts. The scripts are meant to be used for instructional use only - the author does not accept any liability for their use and misuse for other purposes. This repo carries the the GPLv3 license (see the LICENSE file for details).
 
 <ol>
-<li> [Getting started](https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Getting-Started) 
+<li> <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Getting-Started'>Getting started</a> 
 <li> [Uncertainty and Sensitivity Analysis: background](https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Theoretical-Background) 
 </ol>
 
