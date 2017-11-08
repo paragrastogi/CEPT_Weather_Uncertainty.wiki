@@ -8,7 +8,7 @@ Parag is the sole author of these scripts. The scripts are meant to be used for 
 
 <ol>
 <li> <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Getting-Started'>Getting started</a> 
-<li> [Uncertainty and Sensitivity Analysis: background](https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Theoretical-Background) 
+<li> <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Theoretical-Background'>Uncertainty and Sensitivity Analysis: background</a> 
 </ol>
 
 <h4>Footnotes and References</h4>
