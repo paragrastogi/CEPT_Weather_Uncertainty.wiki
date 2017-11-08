@@ -9,6 +9,10 @@ Parag is the sole author of these scripts. The scripts are meant to be used for 
 1. [Getting started](https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Getting-Started) 
 2. [Uncertainty and Sensitivity Analysis: background](https://github.com/paragrastogi/CEPT_Weather_Uncertainty/wiki/Theoretical-Background) 
 
+
+<h4>Footnotes and References</h4>
+
+[1]: Clarke, J. A. 1985. Energy Simulation in Building Design. Bristol \[Avon\]; Boston: A. Hilger.
  
 
 
