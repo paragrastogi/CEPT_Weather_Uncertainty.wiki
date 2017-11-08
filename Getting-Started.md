@@ -34,3 +34,17 @@ We will use the command prompt to install the modules/packages/libraries needed 
 <li> <kbd>conda install scipy</kbd>
 <li> <kbd>conda install pandas</kbd>
 </ul>
+
+If all of these modules installed fine, you are all set to start with the notebooks for this workshop. You can check your installation by using the `conda install <module name>` command again. If the module is already installed, you will get a message saying `All requested packages already installed.`.
+
+Now, how do you actually download these notebooks to your computer? 
+
+<h2>3. Downloading this repository</h2>
+
+<h2>4. Running the IPython notebook</h2>
+
+In the command prompt, navigate to the folder where you have cloned/downloaded this repository. Navigate to the `scripts` directory. Run a `dir` command to see if the IPython notebook exists in the scripts directory. If it does exist, and it should, type the following command: 
+
+<kbd>jupyter notebook tutorial.ipynb</kbd>
+
+You will see a bunch of time-stamped commands start flowing in the command prompt. Your default browser (I use Firefox) will fire up and the notebook will open in a new tab. **Do not close the command prompt where you started the notebook while you are working on it.** This will shut down the python server for your notebook and it will no longer work.
