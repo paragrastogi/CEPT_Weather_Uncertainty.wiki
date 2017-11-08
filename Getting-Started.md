@@ -4,7 +4,7 @@ I will assume you have a Windows computer and an internet connection. You can us
 
 <h2>Installing Python</h2>
 
-Do you already have Python 3 (any version, but preferably 3.6) installed? Great, you're winning already. 
+Do you already have Python 3 (any version, but preferably 3.6) installed? Great, you're winning already. Skip ahead to the next section.
 
 If not, go to the [conda website](https://conda.io/miniconda.html) and install the 64-bit version for Python 3.6. Anaconda is just one distribution of Python (and R) - feel free to install the latest basic python from the project's [own website](https://www.python.org/downloads/windows/).
 
@@ -15,5 +15,5 @@ Set up with Python? Good! Proceed to step 2.
 <h2> Installing Python modules</h2>
 <h4>AKA Command Line Superpowers</h4>
 
-Open a command line. This is that dank black screen with a blinking cursor that all the strange computer people seem to have on their screens, shown [here](https://en.wikipedia.org/wiki/Cmd.exe) in all its glory.
+Open the command prompt with `Windows`+`R`. This is that dank black screen with a blinking cursor that all the strange computer people seem to have on their screens, shown [here](https://en.wikipedia.org/wiki/Cmd.exe) in all its glory. Your parents or professors might call it the "MS-DOS prompt". Ignore them, they are wrong.
 
