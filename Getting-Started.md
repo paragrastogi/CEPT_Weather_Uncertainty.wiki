@@ -41,7 +41,7 @@ Now, how do you actually download all these scripts and notebooks to your comput
 
 <h2>3. Downloading this repository</h2>
 
-In your browser, go to the <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty'>github repo</a>. On that page, you should see a green button labelled **Clone or download**. Click on that to see options. The easiest is to download the repository as a ZIP file. You can also copy the git link (same as the web address but ending in `.git`) and use git on your computer to `clone` or `fork` the repo. See this <a href='https://git-scm.com/download/win'>webpage</a> for instructions on how to download and use git.
+In your browser, go to the <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty'>github repo</a>. On that page, you should see a green button labelled `Clone or download`. Click on that to see options. The easiest is to download the repository as a ZIP file. You can also copy the git link (same as the web address but ending in `.git`) and use git on your computer to `clone` or `fork` the repo. See this <a href='https://git-scm.com/download/win'>webpage</a> for instructions on how to download and use git. Don't be afraid to use the command line interface for big girls/boys.
 
 <h2>4. Running the IPython notebook</h2>
 
