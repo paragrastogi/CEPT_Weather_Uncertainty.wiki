@@ -22,14 +22,23 @@ If you don't see this or you see an error, it could mean one of two things: you 
 
 Set up with Python? Good! Proceed to step 2.
 
+<h2>2. Downloading this repository</h2>
 
-<h2>2. Installing Python modules</h2>
+In your browser, go to the <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty'>github repo</a>. On that page, you should see a green button labelled `Clone or download`. Click on that to see options. The easiest is to download the repository as a ZIP file. You can also copy the git link (same as the web address but ending in `.git`) and use git on your computer to `clone` or `fork` the repo. See this <a href='https://git-scm.com/download/win'>webpage</a> for instructions on how to download and use git. Don't be afraid to use the command line interface for big girls/boys.
+
+<h2>3. Installing Python modules</h2>
 
 Basic Python is pretty nifty, but a lot of the magical maths we will use needs special libraries. You can install the modules/packages/libraries needed for this tutorial in two ways: with a batch file or with individual command prompt commands.
 
 <h4>Batch File</h4>
 
-Double-click on the file in the `installers` directory called `RunThis_Windows.bat` and watch the packages install themselves in the command window that will pop up. If you're running Linux, navigate to the `installers` directory in the terminal and type <kbd>./RunThis_Linux.sh</kbd>.
+Double-click on the file in the `installers` directory called `RunThis_Windows.bat` and watch the packages install themselves in the command window that will pop up. The script will ask you to enter the name of the package manager you would like to use (`pip` or `conda`):
+
+<kbd>Enter name of installer:</kbd>
+
+Make sure you enter the name `conda` in lower case, otherwise the script will just use `pip`. Not catastrophic, but using both `conda` and `pip` is probably not a great plan. If any of the packages are already installed, the package manager will attempt to update them. If they are already at their most recent level, it will do nothing. 
+
+If you're running Linux, navigate to the `installers` directory in the terminal and type `./RunThis_Linux.sh`. This script should behave the same way: ask you for the name of the installer and proceed to install the packages.
 
 <h4>Command Prompt Superpowers</h4>
 
@@ -40,13 +49,9 @@ In the command prompt, use the following commands, in no particular order: <ul>
 <li> <kbd>conda install pandas</kbd>
 </ul>
 
-If all of these modules installed fine, you are all set to start with the notebooks for this workshop. You can check your installation by using the `conda install <module name>` command again. If the module is already installed, you will get a message saying `All requested packages already installed.`.
+If all of these modules installed fine, you are all set to start with the notebooks for this workshop. You can check your installation by using the `conda install <module name>` command again. If the most recent version of a module is already installed, you will get a message saying `All requested packages already installed.`.
 
 Now, how do you actually download all these scripts and notebooks to your computer? 
-
-<h2>3. Downloading this repository</h2>
-
-In your browser, go to the <a href='https://github.com/paragrastogi/CEPT_Weather_Uncertainty'>github repo</a>. On that page, you should see a green button labelled `Clone or download`. Click on that to see options. The easiest is to download the repository as a ZIP file. You can also copy the git link (same as the web address but ending in `.git`) and use git on your computer to `clone` or `fork` the repo. See this <a href='https://git-scm.com/download/win'>webpage</a> for instructions on how to download and use git. Don't be afraid to use the command line interface for big girls/boys.
 
 <h2>4. Running the IPython notebook</h2>
 
