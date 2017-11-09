@@ -34,7 +34,7 @@ Basic Python is pretty nifty, but a lot of the magical maths we will use needs s
 
 Double-click on the file in the `installers` directory called `RunThis_Windows.bat` and watch the packages install themselves in the command window that will pop up. The script will ask you to enter the name of the package manager you would like to use (`pip` or `conda`):
 
-<kbd>Enter name of installer:</kbd>
+<kbd>Enter the name of your preferred package manager (in lower case):</kbd>
 
 Make sure you enter the name `conda` in lower case, otherwise the script will just use `pip`. Not catastrophic, but using both `conda` and `pip` is probably not a great plan. If any of the packages are already installed, the package manager will attempt to update them. If they are already at their most recent level, it will do nothing. 
 
