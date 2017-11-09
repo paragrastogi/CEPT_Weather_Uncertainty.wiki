@@ -1,4 +1,4 @@
-<br>Welcome to the CEPT_Weather_Uncertainty wiki!</br> 
+<strong>Welcome to the CEPT_Weather_Uncertainty wiki!</strong>
 
 Hello! This tutorial contains simple examples of uncertainty propagation using Monte Carlo analysis and a simple linear model of a building's thermal characteristics published in Clarke [1].
 
