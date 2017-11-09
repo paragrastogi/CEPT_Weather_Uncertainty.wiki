@@ -24,9 +24,16 @@ Set up with Python? Good! Proceed to step 2.
 
 
 <h2>2. Installing Python modules</h2>
-<h4>AKA Command Line Superpowers</h4>
 
-We will use the command prompt to install the modules/packages/libraries needed for this tutorial. Use the following commands, in no particular order: <ul>
+Basic Python is pretty nifty, but a lot of the magical maths we will use needs special libraries. You can install the modules/packages/libraries needed for this tutorial in two ways: with a batch file or with individual command prompt commands.
+
+<h4>Batch File</h4>
+
+Double-click on the file in the `installers` directory called `RunThis_Windows.bat` and watch the packages install themselves in the command window that will pop up. If you're running Linux, navigate to the `installers` directory in the terminal and type <kbd>./RunThis_Linux.sh</kbd>.
+
+<h4>Command Prompt Superpowers</h4>
+
+In the command prompt, use the following commands, in no particular order: <ul>
 <li> <kbd>conda install jupyter</kbd>
 <li> <kbd>conda install numpy</kbd>
 <li> <kbd>conda install scipy</kbd>
