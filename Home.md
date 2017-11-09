@@ -1,6 +1,6 @@
-<h1>Welcome to the CEPT_Weather_Uncertainty wiki!</h1>
+<br>Welcome to the CEPT_Weather_Uncertainty wiki!</br> 
 
-Hello! Welcome to the world of uncertainty and sensitivity analysis methods. This tutorial contains simple examples of uncertainty propagation using Monte Carlo analysis and a simple linear model of a building's thermal characteristics published in Clarke [1].
+Hello! This tutorial contains simple examples of uncertainty propagation using Monte Carlo analysis and a simple linear model of a building's thermal characteristics published in Clarke [1].
 
 This repository contains Python scripts and Python-based Jupyter notebooks to accompany Parag Rastogi's seminar and workshop in CEPT University, Ahmedabad, India, on 06 January 2018. 
 
