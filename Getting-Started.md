@@ -42,12 +42,14 @@ If you're running Linux, navigate to the `installers` directory in the terminal 
 
 <h4>Command Prompt Superpowers</h4>
 
-In the command prompt, use the following commands, in no particular order: <ul>
+If you prefer to install the packages manually, type the following commands into the command prompt, in no particular order: <ul>
 <li> <kbd>conda install jupyter</kbd>
 <li> <kbd>conda install numpy</kbd>
 <li> <kbd>conda install scipy</kbd>
 <li> <kbd>conda install pandas</kbd>
 </ul>
+
+Or just type one command <kbd>conda install jupyter, numpy, scipy, pandas</kbd>
 
 If all of these modules installed fine, you are all set to start with the notebooks for this workshop. You can check your installation by using the `conda install <module name>` command again. If the most recent version of a module is already installed, you will get a message saying `All requested packages already installed.`.
 
@@ -60,3 +62,5 @@ In the command prompt, navigate to the folder where you have cloned/downloaded t
 <kbd>jupyter notebook tutorial.ipynb</kbd>
 
 You will see a bunch of time-stamped commands start flowing in the command prompt. Your default browser (I use Firefox) will fire up and the notebook will open in a new tab. **Do not close the command prompt where you started the notebook while you are working on it.** This will shut down the python server for your notebook and it will no longer work.
+
+Each notebook is like an interactive front-end to an instance of `python.exe` running in the background (python 3 in this tutorial). You can also use other backends: R, Julia, or Python 2.
