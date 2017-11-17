@@ -64,3 +64,7 @@ In the command prompt, navigate to the folder where you have cloned/downloaded t
 You will see a bunch of time-stamped commands start flowing in the command prompt. Your default browser (I use Firefox) will fire up and the notebook will open in a new tab. **Do not close the command prompt where you started the notebook while you are working on it.** This will shut down the python server for your notebook and it will no longer work.
 
 Each notebook is like an interactive front-end to an instance of `python.exe` running in the background (python 3 in this tutorial). You can also use other backends: `R`, `Julia`, or `Python 2`.
+
+<h2>Extras: Editing Python Scripts</h2>
+
+So you think Jupyter notebooks are for kids and grandmothers? Then try your hand at editing python files (`.py`). You can save the Jupyter notebook as a python script and run it in the command line directly (expert level), and edit it in an IDE like <a href='https://pythonhosted.org/spyder/'>Spyder</a> or <a href='https://atom.io/'>Atom</a>. A python file is a simple text file - so you can edit it in any basic editor like Notepad++.
