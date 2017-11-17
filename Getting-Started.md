@@ -67,4 +67,4 @@ Each notebook is like an interactive front-end to an instance of `python.exe` ru
 
 <h2>Extras: Editing Python Scripts</h2>
 
-So you think Jupyter notebooks are for kids and grandmothers? Then try your hand at editing python files (`.py`). You can save the Jupyter notebook as a python script and run it in the command line directly (expert level), and edit it in an IDE like <a href='https://pythonhosted.org/spyder/'>Spyder</a> or <a href='https://atom.io/'>Atom</a>. A python file is a simple text file - so you can edit it in any basic editor like Notepad++.
+So you think Jupyter notebooks are for kids and grandmothers? Then try your hand at editing python files (`.py`). You can save the Jupyter notebook as a python script and run it in the command line directly (expert level), and edit it in an IDE like <a href='https://pythonhosted.org/spyder/'>Spyder</a> or <a href='https://www.jetbrains.com/pycharm/'>PyCharm</a>. A python file is a simple text file - so you can edit it in any basic editor like Notepad++ or <a href='https://atom.io/'>Atom</a>.
